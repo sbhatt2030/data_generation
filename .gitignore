@@ -46,7 +46,6 @@ logs/
 /data_generation.rc
 /data_generation.vcxproj.filters
 /icon1.ico
-/README.md
 /ResftulInterface.cpp
 /resource.h
 /simple_cli_main.cpp
@@ -54,3 +53,16 @@ logs/
 /untitled0.py
 /_main_v2.cpp
 /generated_gcode
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Embedded Python runtime (python/) - set up locally, see README.md.
+# Only the project's own scripts and config are tracked.
+/python/*
+!/python/*.py
+!/python/python311._pth
+!/python/requirements.txt
+!/python/test.fnc
+/python/get-pip.py
