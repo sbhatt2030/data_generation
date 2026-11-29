@@ -46,7 +46,7 @@ logs/
 /data_generation.rc
 /data_generation.vcxproj.filters
 /icon1.ico
-/README.md
+/CLAUDE.md
 /ResftulInterface.cpp
 /resource.h
 /simple_cli_main.cpp
